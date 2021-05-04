@@ -22,13 +22,13 @@
 
 * Method: POST
 * Request Headers:
- * Authorization: Bearer {refresh_token}
+  * Authorization: Bearer {refresh_token}
 
 ## /refresh
 
 * Method: POST
 * Request Headers:
- * Authorization: Bearer {refresh_token}
+  * Authorization: Bearer {refresh_token}
 * Response Body:
 ```
 {
