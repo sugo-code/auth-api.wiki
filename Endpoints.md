@@ -35,3 +35,10 @@
  access_token:  String
 }
 ```
+
+## /verify
+
+* Method: GET
+* Request Headers:
+  * Authorization: Bearer {auth_token}
+
