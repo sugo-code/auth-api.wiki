@@ -3,7 +3,7 @@ Welcome to the auth-api wiki!
 
 
 ## Description
-This is an API created for manages authentication, generates JWT access and refresh tokens for users and iot devices,
+This is an API created for manages authentication, generates JWT access and refresh tokens for users and iot devices.
 
 > ### Requirements
 
